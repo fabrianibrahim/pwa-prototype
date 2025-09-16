@@ -1,0 +1,9 @@
+/* Added design tokens and extended styling */
+:root { color-scheme: light dark; --bg:#0d1117; --fg:#e6edf3; --accent:#4da3ff; }
+html, body { margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--fg); -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+main { line-height: 1.5; }
+summary { cursor: pointer; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background:#1b2330; padding:0.15rem 0.35rem; border-radius:4px; }
+@media (prefers-color-scheme: light) { :root { --bg:#ffffff; --fg:#111; --accent:#0d63d6; } code { background:#f2f4f7; } }
